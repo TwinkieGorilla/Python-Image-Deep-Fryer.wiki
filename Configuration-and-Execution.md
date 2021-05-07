@@ -2,7 +2,7 @@
 # Installing the Program
 
 1. Download Image_Deep_Fryer.py
-2. Install the Python libraries NumPy, opencv, random and PIL if they are not installed already.
+2. Install Python libraries NumPy, opencv, random and PIL if they are not installed already.
 
 # Running the Program
 
